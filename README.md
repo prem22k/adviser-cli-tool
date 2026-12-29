@@ -4,7 +4,7 @@
 
 Adviser-CLI is a terminal-native, zero-infrastructure Retrieval-Augmented Generation (RAG) assistant designed to search, query, and summarize large collections of private text and markdown documents. By combining local dense-sparse retrieval with priority-cascade LLM routing, active hardware auto-detection, and circuit-breaker safety, Adviser brings private, fast, and resilient intelligence straight to your command line.
 
-*   🔒 **100% Local Privacy**: Your proprietary source code, system documentation, and secure corporate records never leave your local hardware.
+*   🔒 **Local Index, Your Choice of Model**: Indexing and search always run on your machine. With Ollama or AirLLM nothing leaves it. With a cloud model, your question and the matching passages are sent to that provider.
 *   ⚡ **Zero DevOps Overhead**: Go from `pip install` to interactive context chatting in under 60 seconds with no complex database hosting or server management.
 *   🤖 **Agentic IDE Integration via MCP**: Integrates seamlessly with the Model Context Protocol (MCP) to supply high-fidelity local context directly to advanced IDE agents like Cursor, Claude Code, and Windsurf.
 
